@@ -1,0 +1,15 @@
+[25568:24304:0414/091914.010:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[25568:24304:0414/091914.211:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[11104:5632:0414/091923.509:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-14581D478D4934E2AA736E0BCDAEC9F2 will be ignored
+[25568:9020:0414/091924.498:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[25568:24304:0414/091924.750:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[25568:24304:0414/091924.751:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[25568:24304:0414/091924.753:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[25568:24304:0414/091924.753:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[25568:9020:0414/091924.765:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[25568:9020:0414/092134.876:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[25568:24304:0414/092135.187:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[25568:24304:0414/092135.187:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[25568:24304:0414/092135.187:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[25568:24304:0414/092135.187:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[25568:24304:0414/095842.004:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
